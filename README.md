@@ -2,6 +2,10 @@
 
 Signal bars in the Omarchy A top bar and on the lock screen, plus a Mobile Data tile and a Control Center page. Tap the bar indicator or long-press the tile to open the page. The tile switches data on and off. The page uses the Wi-Fi panel's button style for radio limits and can show separate VoLTE and Wi-Fi Calling switches.
 
+<img src="docs/mobile-4g.png" alt="4G data with VoLTE and Wi-Fi Calling enabled" width="342"> <img src="docs/mobile-3g.png" alt="A modem offering only 2G and 3G" width="342">
+
+These are two simulated hardware profiles rendered with the actual Mobile Data page. The left provider reports LTE and both calling features. The right provider reports only 2G and 3G. Neither example reads a SIM or displays a real carrier.
+
 The [Phone](https://github.com/BLTs-Ice/phone), [Contacts](https://github.com/BLTs-Ice/contacts) and [Messages](https://github.com/BLTs-Ice/messages) applications live in their own repositories. This panel needs a local modem provider. It contains no firmware, SIM data or carrier credentials.
 
 ## Build with Omarchy A
